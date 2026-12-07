@@ -1,1 +1,263 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#000000">
+<title>Fitness</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #191919;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+header {
+    background: #000;
+    padding: 22px 18px;
+    margin: 0 -16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1 {
+    font-size: 29px;
+    margin: 0;
+}
+
+.status {
+    color: #65d66e;
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.section {
+    color: #999;
+    font-size: 15px;
+    margin: 22px 4px 10px;
+}
+
+.card {
+    background: #080808;
+    border-radius: 18px;
+    padding: 17px;
+    margin-bottom: 12px;
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-title {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.level {
+    font-size: 20px;
+}
+
+.strength {
+    color: #dc91a5;
+}
+
+.cardio {
+    color: #83d9bf;
+}
+
+.focus {
+    color: #bca5ec;
+}
+
+.ring {
+    width: 76px;
+    height: 76px;
+    border: 7px solid #353535;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.ring::after {
+    content: "";
+    position: absolute;
+    right: -8px;
+    width: 9px;
+    height: 3px;
+    background: white;
+    border-radius: 3px;
+}
+
+.ring svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+}
+
+.window {
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.pink-window {
+    background: #51373f;
+}
+
+.green-window {
+    background: #31534a;
+}
+
+.progress {
+    height: 7px;
+    background: #ffffff;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.soon {
+    color: #777;
+    font-size: 15px;
+}
+
+.body-title {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.body-row {
+    display: flex;
+    justify-content: space-between;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+.profile {
+    width: 43px;
+    height: 43px;
+    color: #999;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Taurean</h1>
+        <div class="status">Healthy</div>
+    </div>
+
+    <svg class="profile" viewBox="0 0 48 48"
+         fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="24" cy="24" r="21"/>
+        <circle cx="24" cy="17" r="7"/>
+        <path d="M10 39 Q10 27 24 27 Q38 27 38 39"/>
+    </svg>
+</header>
+
+<div class="section">Fitness</div>
+
+<div class="card">
+    <div class="card-top">
+        <div>
+            <div class="card-title strength">
+                Strength Workout
+            </div>
+            <div class="level">Level 1/4</div>
+        </div>
+
+        <div class="ring strength">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 21S2 14 2 7.5C2 2 9 1 12 6C15 1 22 2 22 7.5C22 14 12 21 12 21Z"/>
+            </svg>
+        </div>
+    </div>
+
+    <div class="window pink-window">
+        Workout window
+        <div class="progress"></div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-top">
+        <div>
+            <div class="card-title cardio">
+                Cardio Workout
+            </div>
+            <div class="level">Level 1/4</div>
+        </div>
+
+        <div class="ring cardio">
+            <svg viewBox="0 0 24 24">
+                <path d="M14 1L3 14H11L9 23L21 9H13Z"/>
+            </svg>
+        </div>
+    </div>
+
+    <div class="window green-window">
+        Workout window
+        <div class="progress"></div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-top">
+        <div>
+            <div class="card-title focus">Focus</div>
+            <div class="soon">Coming soon</div>
+        </div>
+
+        <div class="ring focus">
+            <svg viewBox="0 0 24 24">
+                <path d="M1 12Q12 -2 23 12Q12 26 1 12Z"/>
+                <circle cx="12" cy="12" r="4" fill="#080808"/>
+            </svg>
+        </div>
+    </div>
+</div>
+
+<div class="section">Body &amp; Nutrition</div>
+
+<div class="card">
+    <div class="body-title">Body</div>
+
+    <div class="body-row">
+        <span>Muscle</span>
+        <span>Coming soon</span>
+    </div>
+
+    <div class="body-row">
+        <span>Body fat</span>
+        <span>Coming soon</span>
+    </div>
+</div>
+
+<div class="card">
+    <div class="body-title">Calorie Balance</div>
+    <div class="soon">Coming soon</div>
+</div>
+
+</body>
+</html>
+
